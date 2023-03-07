@@ -25,7 +25,7 @@ Example:
 
 ### Installation policies
 
-`extract` specifies if the downloaded file should be extracted after the download process. No additional subfolders get created, it works the same way as the ‚Extract Here‘ option in common archiver software. Defaults to `false` if unspecified.
+`extract` specifies if the downloaded file should be extracted after the download process. No additional subfolders get created, it works the same way as the ‚Extract Here‘ option in common archiving software. Defaults to `false` if unspecified.
 
 Example:
 ```json
