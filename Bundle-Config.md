@@ -92,5 +92,6 @@ As you can see, keys (parameters) from the `.curse.json`/`.url.json` file types 
 Find out more about them here:
 - https://github.com/Janrupf/mod-director/wiki/Curse-mod-files
 - https://github.com/Janrupf/mod-director/wiki/Raw-downloads
+- https://github.com/TerraFirmaCraft-The-Final-Frontier/FileDirector/wiki/Additional-Keys
 
 _This feature is supported in version 1.6.0+_
