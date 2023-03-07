@@ -1,4 +1,4 @@
-## Fetching FileDirectory configs remotely
+## Fetching FileDirector configs remotely
 
 With this file type, you can point local FileDirector configs to any FileDirector configs hosted on the internet.
 
