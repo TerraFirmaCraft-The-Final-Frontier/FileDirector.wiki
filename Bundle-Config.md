@@ -24,10 +24,10 @@ Or for multiple raw downloads:
 	"url":
 	[
 		{
-            "url": "https://mymod.com/download/mod.jar"
+			"url": "https://mymod.com/download/mod.jar"
 		},
 		{
-            "url": "https://mymod.com/download/another_mod.jar"
+			"url": "https://mymod.com/download/another_mod.jar"
 		}
 	]
 }
@@ -49,10 +49,10 @@ Or even both:
 	"url":
 	[
 		{
-            "url": "https://mymod.com/download/mod.jar"
+			"url": "https://mymod.com/download/mod.jar"
 		},
 		{
-            "url": "https://mymod.com/download/another_mod.jar"
+			"url": "https://mymod.com/download/another_mod.jar"
 		}
 	]
 }
