@@ -1,5 +1,7 @@
 ## Downloading multiple files
 
+With this file type, you can bundle multiple mods or files in one JSON file.
+
 First of all, your config file needs to end with `.bundle.json`.
 
 Then, the format needs to be the following for multiple Curse mods:
