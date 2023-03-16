@@ -63,6 +63,8 @@ Example:
 
 `supersede` specifies an existing file which gets superseded by the new file. In terms of mod updates, this would be the file name of the old mod.
 
+Example:
+
 ```json
 {
 	"addonId": 637540,
@@ -76,3 +78,19 @@ Example:
 ```
 
 `DramaticTrees-1.12.2-0.13.2.jar` supersedes `DramaticTrees-1.12.2-0.13.1.jar`. The superseded file gets disabled by adding `.disabled-by-mod-director` to the file name.
+
+### modpackVersion
+
+`modpackVersion` specifies a required modpack version. The file only gets downloaded if it matches either the `localVersion` or `remoteVersion` key in the `modpack.json` config file.
+
+Example:
+
+```json
+{
+	"url": "https://my-mod.com/download/mod.jar",
+	"installationPolicy":
+	{
+		"modpackVersion": "1.2.4"
+	}
+}
+```
