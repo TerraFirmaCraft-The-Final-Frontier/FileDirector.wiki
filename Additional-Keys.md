@@ -27,6 +27,8 @@ Example:
 
 ## Installation policies
 
+### extract
+
 `extract` specifies if the downloaded file should be extracted after the download process. No additional subfolders get created, it works the same way as the ‚Extract Here‘ option in common archiving software. Defaults to `false` if unspecified.
 
 Example:
@@ -41,6 +43,8 @@ Example:
 }
 ```
 
+### downloadAlways
+
 `downloadAlways` specifies if the file should be re-downloaded even if it exists locally. Only takes effect if no hash values are supplied. Defaults to `false` if unspecified.
 
 Example:
@@ -54,6 +58,8 @@ Example:
 	}
 }
 ```
+
+### supersede
 
 `supersede` specifies an existing file which gets superseded by the new file. In terms of mod updates, this would be the file name of the old mod.
 
