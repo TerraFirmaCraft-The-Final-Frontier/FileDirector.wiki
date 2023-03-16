@@ -1,6 +1,6 @@
 ## Fetching FileDirector configs remotely
 
-With this file type, you can point local FileDirector configs to any FileDirector configs hosted on the internet.
+With this config type, you can point local FileDirector configs to any FileDirector configs hosted on the internet.
 
 First of all, your config file needs to end with `.remote.json`.
 
