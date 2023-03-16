@@ -75,3 +75,5 @@ For specific modpack update use cases, you might want to compare the local versi
 	"refuseLaunch": true
 }
 ```
+
+_This feature is supported in version 1.7.0+_
