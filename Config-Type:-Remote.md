@@ -10,6 +10,6 @@ Then, the format needs to be the following:
 	"url": "https://myconfig.com/download/mod.curse.json"
 }
 ```
-`url` is the only supported key (parameter) and needs to contain the full file name + extension inside the URL.
+`url` is the only supported key and needs to contain the full file name + extension inside the URL.
 
 _This feature is supported in version 1.6.0+_
