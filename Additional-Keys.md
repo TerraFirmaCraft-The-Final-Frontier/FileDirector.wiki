@@ -3,6 +3,7 @@
 `fileName` specifies a custom file name for Curse mods just like for raw downloads.
 
 Example:
+
 ```json
 {
 	"addonId": 123456,
@@ -16,6 +17,7 @@ Example:
 `folder` specifies the modpack subfolder the file gets downloaded to. Defaults to `mods` if unspecified. Included in the original mod, but undocumented.
 
 Example:
+
 ```json
 {
 	"url": "https://my-mod-script.com/download/script.zs",
@@ -23,11 +25,12 @@ Example:
 }
 ```
 
-### Installation policies
+## Installation policies
 
 `extract` specifies if the downloaded file should be extracted after the download process. No additional subfolders get created, it works the same way as the ‚Extract Here‘ option in common archiving software. Defaults to `false` if unspecified.
 
 Example:
+
 ```json
 {
 	"url": "https://my-mod-archive.com/download/archive.zip",
@@ -41,6 +44,7 @@ Example:
 `downloadAlways` specifies if the file should be re-downloaded even if it exists locally. Only takes effect if no hash values are supplied. Defaults to `false` if unspecified.
 
 Example:
+
 ```json
 {
 	"url": "https://my-mod.com/download/mod.jar",
@@ -50,3 +54,19 @@ Example:
 	}
 }
 ```
+
+`supersede` specifies an existing file which gets superseded by the new file. In terms of mod updates, this would be the file name of the old mod.
+
+```json
+{
+	"addonId": 637540,
+	"fileId": 4398759,
+	"fileName": "DramaticTrees-1.12.2-0.13.2.jar",
+	"installationPolicy":
+	{
+		"supersede": "DramaticTrees-1.12.2-0.13.1.jar"
+	}
+}
+```
+
+`DramaticTrees-1.12.2-0.13.2.jar` supersedes `DramaticTrees-1.12.2-0.13.1.jar`. The superseded file gets disabled by adding `.disabled-by-mod-director` to the file name.
