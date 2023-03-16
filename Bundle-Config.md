@@ -1,6 +1,6 @@
 ## Downloading multiple files
 
-With this file type, you can bundle multiple mods or files in one JSON file.
+With this config type, you can bundle multiple mods or files in one JSON file.
 
 First of all, your config file needs to end with `.bundle.json`.
 
