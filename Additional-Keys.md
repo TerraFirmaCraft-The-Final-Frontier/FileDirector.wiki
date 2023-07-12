@@ -43,6 +43,21 @@ Example:
 }
 ```
 
+If you wish to delete the archive after extraction, you can provide the key `deleteAfterExtract`. Keep in mind that this will result in behavior similar to `downloadAlways` as the archive is no longer present.
+
+Example:
+
+```json
+{
+	"url": "https://my-mod-archive.com/download/archive.zip",
+	"installationPolicy":
+	{
+		"extract": true,
+		"deleteAfterExtract": true
+	}
+}
+```
+
 ### downloadAlways
 
 `downloadAlways` specifies if the file should be re-downloaded even if it exists locally. Only takes effect if no hash values are supplied. Defaults to `false` if unspecified.
