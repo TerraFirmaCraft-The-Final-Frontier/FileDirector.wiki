@@ -44,4 +44,4 @@ This config type can also be used in config bundles:
 }
 ```
 
-_This feature is supported in version 1.7.0+_
+_This feature is supported in version 1.7.0_
