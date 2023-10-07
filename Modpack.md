@@ -12,7 +12,7 @@ The modpack version can either be directly specified in the config file by using
 		"path": "my-logo.png",
 		"width": 64,
 		"height": 64
-	}
+	},
 	"localVersion": "1.2.4"
 }
 ```
@@ -27,7 +27,7 @@ Or it can be specified remotely by using `remoteVersion`, which needs to link to
 		"path": "my-logo.png",
 		"width": 64,
 		"height": 64
-	}
+	},
 	"remoteVersion": "https://gist.githubusercontent.com/ACGaming/24f9fae4e87ffe55fccbd4bd38347339/raw/0cd99def858c9cc22d087057f3efc5e8e24cd72f/version_test.txt"
 }
 ```
