@@ -1,4 +1,4 @@
-## Downloading jars from the internet
+## Downloading files from the internet
 ### Direct links
 First of all, your file needs to end with `.url.json`. Then, the format needs to be the following:
 ```json
@@ -14,7 +14,7 @@ Sometimes you may want to override the file name, in that case you can use the `
     "fileName": "the-final-name.jar"
 }
 ```
-In general, it is recommended to specify the file name, if it can't be clearly obtained from the url.
+In general, it is recommended to specify the file name, if it can't be clearly obtained from the URL.
 
 Practical example:
 ```json
@@ -43,11 +43,13 @@ Practical example:
 }
 ```
 
+_This feature is supported in version 1.0+_
+
 ## Complicated mods
-While we give our best to correctly inject mods into forge or other mod loaders, some might require a few hacks to work. Those are disabled by default, and need to be enabled in the respective configuration file for the mod.
+While we give our best to correctly inject mods into Forge or other mod loaders, some might require a few hacks to work. Those are disabled by default, and need to be enabled in the respective configuration file for the mod.
 
 ### Launchwrapper Tweakers with low tweak order (e.g. OptiFine)
-Some mods require to be injected before forge itself. This is not possible without manipulating the LaunchClassLoader, and thus requires a special entry in the `options` key:
+Some mods require to be injected before Forge itself. This is not possible without manipulating the LaunchClassLoader, and thus requires a special entry in the `options` key:
 ```json
 {
     "url": "https://my-core-mod.com/download/mod.jar",
@@ -60,9 +62,9 @@ Some mods require to be injected before forge itself. This is not possible witho
 Practical example (uses `follows` key, not required for `"launchwrapperTweakerForceNext"`):
 ```json
 {
-    "url": "http://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_F5.jar",
-    "follows": ["OptiFine 1.12.2 HD U F5"],
-    "fileName": "Optifine_1.12.2_HD_U_F5.jar",
+    "url": "http://optifine.net/adloadx?f=OptiFine_1.12.2_HD_U_G5.jar",
+    "follows": ["OptiFine 1.12.2 HD U G5"],
+    "fileName": "Optifine_1.12.2_HD_U_G5.jar",
     "options": {
         "launchwrapperTweakerForceNext": true
     }
