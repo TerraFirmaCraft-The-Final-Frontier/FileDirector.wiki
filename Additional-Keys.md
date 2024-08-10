@@ -1,6 +1,6 @@
-## Curse mods
+## Curse/Modrinth mods
 
-`fileName` specifies a custom file name for Curse mods just like for raw downloads.
+`fileName` specifies a custom file name for Curse/Modrinth mods just like for raw downloads.
 
 Example:
 
