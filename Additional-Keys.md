@@ -2,7 +2,7 @@
 
 `fileName` specifies a custom file name for Curse/Modrinth mods just like for raw downloads.
 
-Example:
+Curse example:
 
 ```json
 {
