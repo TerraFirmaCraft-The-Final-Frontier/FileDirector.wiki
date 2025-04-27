@@ -110,10 +110,12 @@ Example:
 }
 ```
 
-## Metadata: Server vs Client mods
+## Metadata
+
+### Server vs Client mods
 - Specifying whether a file is to be downloaded to the Server-side or the Client-side (This does not have to be a mod file)
 
-### Clientside example of a mod downloaded from CurseForge
+Clientside example of a mod downloaded from CurseForge
 ```json
 {
 	"curse":
@@ -129,7 +131,7 @@ Example:
 }
 ```
 
-### Serverside example of a file being downloaded via an URL
+Serverside example of a file being downloaded via an URL
 ```json
 {
 	"url":
@@ -144,7 +146,7 @@ Example:
 }
 ```
 
-### Example of CurseForge, Modrinth & URL downloads (via [Config Type: Bundles](https://github.com/TerraFirmaCraft-The-Final-Frontier/FileDirector/wiki/Config-Type:-Bundle))
+Example of CurseForge, Modrinth & URL downloads (via [Config Type: Bundles](https://github.com/TerraFirmaCraft-The-Final-Frontier/FileDirector/wiki/Config-Type:-Bundle))
 ```json
 {
 	"url":
