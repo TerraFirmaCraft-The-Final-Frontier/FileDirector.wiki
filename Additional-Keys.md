@@ -109,3 +109,72 @@ Example:
 	}
 }
 ```
+
+## Metadata: Server vs Client mods
+- Specifying whether a file is to be downloaded to the Server-side or the Client-side (This does not have to be a mod file)
+
+### Clientside example of a mod downloaded from CurseForge
+```json
+{
+	"curse":
+	[
+		{
+			"addonId": 000000,
+			"fileId": 000000,
+			"metadata": {
+				"side": "CLIENT"
+			}
+		}
+	]
+}
+```
+
+### Serverside example of a file being downloaded via an URL
+```json
+{
+	"url":
+	[
+		{
+			"url": "https://example.com/YOUR_URL_HERE.jar",
+			"metadata": {
+				"side": "SERVER"
+			}
+		}
+	]
+}
+```
+
+### Example of CurseForge, Modrinth & URL downloads (via [Config Type: Bundles](https://github.com/TerraFirmaCraft-The-Final-Frontier/FileDirector/wiki/Config-Type:-Bundle))
+```json
+{
+	"url":
+	[
+		{
+			"url": "https://example.com/YOUR_URL_HERE.jar",
+			"metadata": {
+				"side": "SERVER"
+			}
+		}
+	],
+	"curse":
+	[
+		{
+			"addonId": 000000,
+			"fileId": 000000,
+			"metadata": {
+				"side": "SERVER"
+			}
+		}
+	],
+	"modrinth":
+	[
+		{
+			"addonId": 000000,
+			"fileId": 000000,
+			"metadata": {
+				"side": "CLIENT"
+			}
+		}
+	]
+}
+```
